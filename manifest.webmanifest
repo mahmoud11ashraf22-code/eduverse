@@ -1,0 +1,17 @@
+{
+  "name": "EDUVERSE — عالم التعليم الذكي",
+  "short_name": "EDUVERSE",
+  "description": "منصة تعليمية متكاملة: مناهج من الابتدائي للجامعة، دروس مشروحة، امتحانات بتصحيح على السيرفر، ومدرّس ذكي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1020",
+  "theme_color": "#6C2BD9",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
