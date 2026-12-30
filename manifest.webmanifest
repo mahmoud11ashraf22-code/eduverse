@@ -10,14 +10,85 @@
   "orientation": "portrait",
   "background_color": "#0B1020",
   "theme_color": "#6C2BD9",
-  "categories": ["education", "productivity"],
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
-    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "المناهج", "short_name": "المناهج", "url": "./index.html#/catalog", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] },
-    { "name": "المدرّس الذكي", "short_name": "المدرّس", "url": "./index.html#/tutor", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] },
-    { "name": "المكتبة", "short_name": "المكتبة", "url": "./index.html#/library", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "المناهج",
+      "short_name": "المناهج",
+      "url": "./index.html#/catalog",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "المدرّس الذكي",
+      "short_name": "المدرّس",
+      "url": "./index.html#/tutor",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "المكتبة",
+      "short_name": "المكتبة",
+      "url": "./index.html#/library",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/home.png",
+      "sizes": "430x932",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الصفحة الرئيسية — منهجك كامل للإعدادي والثانوي"
+    },
+    {
+      "src": "./screenshots/catalog.png",
+      "sizes": "430x932",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "المناهج — اختار مرحلتك وصفك ومادتك"
+    }
   ]
 }
